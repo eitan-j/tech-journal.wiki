@@ -1,5 +1,1 @@
-* [[Home]]
-    *  [[SYS140]]
-        * [[Labs|SYS140 Labs]]
-        * [[Reading Notes|SYS140 Reading Notes]]
-    * [[NET150]]
+This is Eitan's tech journal. Use the sidebar to navigate.
