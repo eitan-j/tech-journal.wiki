@@ -1,0 +1,1 @@
+https://github.com/eitan-j/tech-journal.wiki.git
