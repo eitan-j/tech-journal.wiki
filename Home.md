@@ -1,10 +1,5 @@
 ### Courses
-<details open>
-<summary>[[SYS140]]</summary>
-
-* [[Labs|SYS140 Labs]] <br>
-* [[Reading Notes|SYS140 Reading Notes]]
-
-</details>
-
-[[NET150]]
+*  [[SYS140]]
+    * [[Labs|SYS140 Labs]]
+    * [[Reading Notes|SYS140 Reading Notes]]
+* [[NET150]]
