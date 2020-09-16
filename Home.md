@@ -1,1 +1,1 @@
-This is Eitan's tech journal. Use the sidebar to navigate.
+This is Eitan's tech journal.
