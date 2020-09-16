@@ -1,5 +1,3 @@
 * [[Home]]
-    *  [[SYS140]]
-        * [[Labs|SYS140 Labs]]
-        * [[Reading Notes|SYS140 Reading Notes]]
+    * [[SYS140]]
     * [[NET150]]
