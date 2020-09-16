@@ -1,1 +1,3 @@
-This is Eitan's tech journal.
+This is Eitan's tech journal.  
+[[NET150]]  
+[[SYS140]]
