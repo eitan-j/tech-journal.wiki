@@ -21,11 +21,6 @@
 * Host ID - last part of IP - Specific device - Varies in length
 * IPv4 - ~4.3 billion addresses
 * IPv6 - ~79 octillion times more addresses
-# 9/15/2020
-### Packet tracer
-* To configure - click on PC, config
-* To connect - use connection tab (lightning bolt), choose connection (lightning bolt is auto)
-* To use command - click on PC, desktop, terminal, type command
 # 9/22/2020
 ### LAN
 * Switch
