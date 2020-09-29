@@ -1,4 +1,4 @@
-This is Eitan's tech journal.
-[[NET150 Labs]]
+This is Eitan's tech journal.  
+[[NET150 Labs]]  
 [[NET150 Class]]  
 [[SYS140]]
