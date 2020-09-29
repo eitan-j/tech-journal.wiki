@@ -3,7 +3,7 @@
 ### Packet tracer
 # Lab 4-1
 ### Packet tracer
-* Pretty much the same as [[Lab 2-1||NET150-Labs#lab-2-1]]
+* Pretty much the same as [Lab 2-1](#Lab-2-1)
 # Lab 3-1
 ### Wireshark
 * Must run as administrator to delete ARP cache
