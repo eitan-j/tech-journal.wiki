@@ -1,3 +1,15 @@
+# 9/22/2020
+### LAN
+* Switch
+    * star topology
+    * lookup table
+    * layer 2
+* Hub
+    * dumb
+    * layer 1
+* Address Resolution Protocol - ask who is
+* ARP Cache - stores ARP info (lookup table)
+
 # 9/14/2020
 ### OSI Model - 7 layer network protocol
 * Layer 1 - physical layer - physical or EM ect. data
@@ -7,6 +19,7 @@
 * Layer 5 - session Layer - interacts with OS
 * Layer 6 - presentation Layer - translates data
 * Layer 7 - application Layer - user input and output
+
 # 9/11/2020
 ### Topologies
 * Star - central hub
@@ -21,14 +34,3 @@
 * Host ID - last part of IP - Specific device - Varies in length
 * IPv4 - ~4.3 billion addresses
 * IPv6 - ~79 octillion times more addresses
-# 9/22/2020
-### LAN
-* Switch
-    * star topology
-    * lookup table
-    * layer 2
-* Hub
-    * dumb
-    * layer 1
-* Address Resolution Protocol - ask who is
-* ARP Cache - stores ARP info (lookup table)
