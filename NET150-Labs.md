@@ -1,6 +1,13 @@
 # Lab 4-3
+### Packet tracer
+* Set default gateway in router and in end devices
+* Make sure to set port status to "on" in router config
+* Stopwatch icon for packet simulation mode
+* Can save setting etc. in router config
 # Lab 4-2
 ### Packet tracer
+* To add IP - in config, select NIC card and set IP and mask
+* ```show mac-address-table``` in switch CLI to see what MAC address is connected to what port
 # Lab 4-1
 ### Packet tracer
 * Pretty much the same as [Lab 2-1](#Lab-2-1)
