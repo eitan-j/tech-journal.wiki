@@ -1,3 +1,6 @@
+# 10/2/2020
+* Straight-through cable - connects dissimilar devices
+* Cross-over cable - connects similar devices
 # 9/22/2020
 ### LAN
 * Switch
