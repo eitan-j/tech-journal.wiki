@@ -1,6 +1,21 @@
+# 10/6/2020
+### Addressing and Subnetting
+* IP - 32 bits
+* Binary place value n is 2<sup>n</sup>
+* Net ID is at start - Host ID is rest
+* Subnet mask ANDs address to get net ID
+* If net IDs are same, in same network
+* Slash (CIDR) notation shows number of net ID bits
+* All 0s - refers to network
+* All 1s - broadcast
+* Number of subnets created is 2<sup>x</sup> where x is borrowed bits
+* Number of hosts is 2<sup>y</sup> where y is host bits (-2 for usable)
+* Some address ranges are private or reserved
+
 # 10/2/2020
 * Straight-through cable - connects dissimilar devices
 * Cross-over cable - connects similar devices
+
 # 9/22/2020
 ### LAN
 * Switch
