@@ -1,3 +1,7 @@
+# Lab 6-1
+* Subnet address - lowest host on subnet
+* Broadcast address - highest host on subnet 
+
 # Lab 5-1
 ### Packet tracer
 * Router connecting to PC uses cross-over cable
