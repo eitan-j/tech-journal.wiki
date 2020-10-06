@@ -13,7 +13,7 @@
 # Lab 4-2
 ### Packet tracer
 * To add IP - in config, select NIC card and set IP and mask
-* ```show mac-address-table``` in switch CLI to see what MAC address is connected to what port
+* `show mac-address-table` in switch CLI to see what MAC address is connected to what port
 
 # Lab 4-1
 ### Packet tracer
@@ -22,10 +22,10 @@
 # Lab 3-1
 ### Wireshark
 * Must run as administrator to delete ARP cache
-* ```arp -a``` - shows ARP cache
-* ```arp -d``` - deletes ARP cache
+* `arp -a` - shows ARP cache
+* `arp -d` - deletes ARP cache
 * ARP request will automatically start - make sure to start capture before deleting
-* ```ff.ff.ff.ff.ff.ff``` is broadcast MAC address - sent to all on network
+* `ff.ff.ff.ff.ff.ff` is broadcast MAC address - sent to all on network
 * ARP is only used within a network
 
 # Lab 2-2
@@ -42,9 +42,9 @@
 
 # Lab 1-1
 ### Part 1
-* ```ipconfig``` - shows network info
-* ```ipconfig /all``` - shows more info
-* ```ping [address]``` - tests connection to ```[address]```
+* `ipconfig` - shows network info
+* `ipconfig /all` - shows more info
+* `ping [address]` - tests connection to `[address]`
 ### Part 2
-* ```tracert [address]``` - shows route to ```[address]```
-* ```nslookup [address]``` - shows IPs of ```[address]```
+* `tracert [address]` - shows route to `[address]`
+* `nslookup [address]` - shows IPs of `[address]`
