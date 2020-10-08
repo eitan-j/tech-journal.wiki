@@ -1,4 +1,5 @@
 # Lab 6-2
+* Each port on a router has to connect to a different subnet
 
 # Lab 6-1
 * Subnet address - lowest host on subnet
