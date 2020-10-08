@@ -1,3 +1,5 @@
+# Lab 6-2
+
 # Lab 6-1
 * Subnet address - lowest host on subnet
 * Broadcast address - highest host on subnet 
