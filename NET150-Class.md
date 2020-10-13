@@ -1,3 +1,9 @@
+# 10/13/2020
+### Subnetting review
+* Review of [last class](#10/6/2020)
+* Lowest usable address - 1 above net address
+* Highest usable address - 1 below broadcast address
+
 # 10/6/2020
 ### Addressing and Subnetting
 * IP - 32 bits
@@ -6,8 +12,8 @@
 * Subnet mask ANDs address to get net ID
 * If net IDs are same, in same network
 * Slash (CIDR) notation shows number of net ID bits
-* All 0s - refers to network
-* All 1s - broadcast
+* All 0s - lowest address - network address
+* All 1s - highest address - broadcast address
 * Number of subnets created is 2<sup>x</sup> where x is borrowed bits
 * Number of hosts is 2<sup>y</sup> where y is host bits (-2 for usable)
 * Some address ranges are private or reserved
