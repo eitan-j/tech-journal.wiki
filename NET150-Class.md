@@ -4,6 +4,7 @@
 * Highest usable address - 1 below broadcast address
 * Use VLSM table
 * Subnets do not have to use the same mask
+* Largest subnets should go first
 
 # 10/6/2020
 ### Addressing and Subnetting
