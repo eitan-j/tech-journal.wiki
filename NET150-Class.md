@@ -1,8 +1,9 @@
 # 10/13/2020
-### Subnetting review
-* Review of [last class](#10/6/2020)
+### More subnetting
 * Lowest usable address - 1 above net address
 * Highest usable address - 1 below broadcast address
+* Use VLSM table
+* Subnets do not have to use the same mask
 
 # 10/6/2020
 ### Addressing and Subnetting
