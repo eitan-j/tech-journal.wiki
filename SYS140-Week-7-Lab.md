@@ -25,13 +25,13 @@ Run Process Explorer with administrative rights in your Windows 10 VM. Answer th
 
 **Process Explorer**
 
-** 1. Which process (other than System Idle) is using the most CPU? (Click on the CPU tab to sort by the most used)  How much is it using?**
+**1. Which process (other than System Idle) is using the most CPU? (Click on the CPU tab to sort by the most used)  How much is it using?**
 **NOTE: This will change in real-time so use whatever is showing up the most often.**
 **NOTE: System Idle Process is **not** a real process.  It is how idle your Processor is on the system.**
 
-** 2. Which Process is using the most memory (Private Bytes and Working Set combined)? How much of each?**
+**2. Which Process is using the most memory (Private Bytes and Working Set combined)? How much of each?**
 
- **3. What are “Private Bytes” and “Working Set?”  How are those relevant to the question in this assignment?**
+**3. What are “Private Bytes” and “Working Set?”  How are those relevant to the question in this assignment?**
 
 **CITE the source(s) where you found the response to the question above.**
 
@@ -61,7 +61,7 @@ NOTE: This is to help you start the process of learning to find out how to analy
 
 
  
- **5. Export the results of autoruns into a CSV file. Upload the CSV file as a separate file when you submit your link for this assignment**
+**5. Export the results of autoruns into a CSV file. Upload the CSV file as a separate file when you submit your link for this assignment**
 
 NOTE: Why is it important to save the data to a CSV file?  Comma-separated Values (CSV) provides a format that makes it easy to view the data in a spreadsheet so it can be sorted and searched.  CSV also provides a unified format to make it easy to parse using scripting and programming languages.  NOTE: Even though it is called “Comma-separated Values,” you can have the data separated by other values besides a comma.
 
@@ -73,7 +73,7 @@ DISCUSSION: Have you ever found that your hard drive is running out of space and
 
 Be sure you have the text in bold below in your GitHub submission AND the answer underneath. 
 
-**DU **
+**DU**
 **Preparation:**
 
 **1. Download DU from the sysinternals website**
