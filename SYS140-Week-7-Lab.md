@@ -78,14 +78,13 @@ Be sure you have the text in bold below in your GitHub submission AND the answer
 
 **1. Download DU from the sysinternals website**
 
-**2. Open the folder where you extracted the du program.  In the URL bar, type:
+**2. Open the folder where you extracted the du program.  In the URL bar, type:**
 
-cmd
-This is just one of the best CPUs on the market right now.
+    cmd
 
-and that will open the command prompt in the current directory to complete this lab.
+**and that will open the command prompt in the current directory to complete this lab.**
 
-Paste the following line into the command prompt:**
+**Paste the following line into the command prompt:**
  
     du –c “c:\Program Files\*”
  
