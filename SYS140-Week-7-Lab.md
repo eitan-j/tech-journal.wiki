@@ -49,9 +49,13 @@ Extract and run the Autoruns file (Autoruns64) and select the Everything Tab.
 Be sure you have the text in bold below in your GitHub submission AND the answer underneath. 
 
 **Autoruns**
+
 **1. Look through the entries.**
+
 **2. Click the Logon Tab. How many “Auto Entry” results do you see?**
+
 **3. Look through all of the entries that startup at Logon. Find three to do some research on. What information can you find out about those processes after performing an online search?**
+
 NOTE: This is to help you start the process of learning to find out how to analyze your computer system.
 
 
