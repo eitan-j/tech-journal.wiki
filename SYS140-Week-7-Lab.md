@@ -29,13 +29,24 @@ Run Process Explorer with administrative rights in your Windows 10 VM. Answer th
 **NOTE: This will change in real-time so use whatever is showing up the most often.**
 **NOTE: System Idle Process is **not** a real process.  It is how idle your Processor is on the system.**
 
+**chrome.exe is using the most CPU, and is using 2.47%.**
+
 **2. Which Process is using the most memory (Private Bytes and Working Set combined)? How much of each?**
+
+**MsMpEng.exe is using the most memory. It is using 817,652 K of Private Bytes and 711,328 K of Working Set**
 
 **3. What are “Private Bytes” and “Working Set?”  How are those relevant to the question in this assignment?**
 
+**Private Bytes are memory that is exclusive to that application. Working Set are the pages that are in physical memory.**
+
 **CITE the source(s) where you found the response to the question above.**
 
+**[[Private Bytes VS Working Set in Process Explorer - Super User|https://superuser.com/questions/618686/private-bytes-vs-working-set-in-process-explorer]]**
+
 **4. What options does Process Explorer offer that Task Manager does not?**
+
+**Process Explorer allows configuration, setting process priority, creating dumps, suspending processes, and other things.**
+
 Autoruns
  
 DISCUSSION: There are a lot of programs that autostart when you load Windows.  Some are required, but others are loaded by the manufacturer that you didn’t even know existed.
@@ -54,16 +65,29 @@ Be sure you have the text in bold below in your GitHub submission AND the answer
 
 **2. Click the Logon Tab. How many “Auto Entry” results do you see?**
 
+**I see 16 entries**
+
 **3. Look through all of the entries that startup at Logon. Find three to do some research on. What information can you find out about those processes after performing an online search?**
 
 NOTE: This is to help you start the process of learning to find out how to analyze your computer system.
 
+**I have AMD Dual-Core Optimizer, despite having no AMD processor. It seems to have been installed with some game. It likely isn’t doing anything. I removed it.**
+
+**Java Update Scheduler checks for Java updates every week.**
+
+**Windows Command Processor is needed for Windows and has to do with the command prompt. I learned that malicious actors can disguise malware as Windows Command Processor.**
 
 **CITE the source(s) where you found the response to the question above.**
 
+**[[why do i have AMD Dual-Core Optimizer? - Linus Tech Tips|https://linustechtips.com/main/topic/410872-why-do-i-have-amd-dual-core-optimizer/]]**
+
+**[[What Is jusched.exe and Why Is It Running? - How-To Geek|https://www.howtogeek.com/howto/windows-vista/what-is-juschedexe-and-why-is-it-running/#:~:text=If%20you've%20looked%20in,are%20new%20updates%20to%20Java]]**
+
+**[[Fix: Windows Command Processor on Startup in Windows 10 - Appuals.com|https://appuals.com/fix-windows-command-processor-startup-windows-10/]]**
+
 **4. Right-click on a startup entry. What options are available to you? What do they mean?  In the screenshot below, I did a right-click on the entry “Java” the questions “What do they mean?” is asking what the options in the context menu mean (“Delete”, “Copy”, etc.)**
 
-
+**The delete option deletes an autostart. Jump to Image shows the location on disk. Jump to Entry shows the autostart entry in the registry. Copy copies the information about the entry. Verify Image verifies the code signature. Check VirusTotal uploads the files to VirusTotal to be scanned. Process Explorer shows the details of the process if it is running. Search Online Googles the program. Find searches the entries for specific text. Properties shows properties of the program.**
  
 **5. Export the results of autoruns into a CSV file. Upload the CSV file as a separate file when you submit your link for this assignment**
 
@@ -94,10 +118,13 @@ Be sure you have the text in bold below in your GitHub submission AND the answer
  
 **3. What information does this give you? How useful is this? Only handwritten submissions are required here. (1 point)**
  
+**It shows info about how much data is in the directory. It’s somewhat useful, but doesn’t tell me what is taking up the most data.**
+
 **4. Add a 2 level search by adding “–L 2” to the command line after the command you typed in #2**
  
 **5. Is this more useful? How would you use this tool to track down where your disk is filling up?**
 
+**Yes. I could export it as a CSV, and order and analyse the data in a program such as Excel.**
 
 SUBMISSION SUMMARY:
     • Answers to questions #1 through #4 in ‘Processes’
