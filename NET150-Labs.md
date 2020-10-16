@@ -1,4 +1,4 @@
-# [[Lab 7-1 & 7-2]]
+# [[Lab 7-1 & 7-2|Lab 7.1 and 7.2]]
 
 # Lab 6-2
 * Each port on a router has to connect to a different subnet
