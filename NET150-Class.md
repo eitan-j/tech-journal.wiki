@@ -1,5 +1,5 @@
 # 10/13/2020
-### More subnetting
+### More Subnetting
 * Lowest usable address - 1 above net address
 * Highest usable address - 1 below broadcast address
 * Use VLSM table
