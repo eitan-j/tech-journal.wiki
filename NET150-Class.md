@@ -1,3 +1,7 @@
+# 10/20/2020
+* Routing is needed for packets to cross multiple routers
+* `tracert` traces route
+
 # 10/13/2020
 ### More Subnetting
 * Lowest usable address - 1 above net address
