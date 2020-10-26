@@ -1,3 +1,20 @@
+# 10/26/2020
+### Networking
+* Devices can directly communicate to devices on the same Local Area Network (LAN)
+* ARP - find MAC address from IP address
+* ARP cache - temporary cache of ARP data
+* Metropolitan Area Network - multiple LANs connected in a city
+* Wide Area Network - big
+* Wireless versions of networks
+* Server - computer that shares data
+* Workgroup - group of computers in a network
+* Domain - central controller
+* Switch - communication between hosts
+* Hub - broadcasts incoming data
+* Cables use "Cat" standards
+* RJ45 ports are used
+* Cable management is important
+
 # 10/19/2020
 ### Linux
 * Differing GUIs
