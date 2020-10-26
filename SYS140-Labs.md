@@ -1,6 +1,8 @@
-### Lab 0
-Set up Windows and Linux remote access.
+### [[Week 9 - Exploring Network Tools| SYS140 Exploring Network Tools]]
+### [[Week 7| SYS140 Week 7 Lab]]
+### [[Lab 5|SYS140 Lab 5]]
 ### Lab 1
 Translated between decimal, hex, and binary.
-### [[Lab 5|SYS140 Lab 5]]
-### [[Week 7| SYS140 Week 7 Lab]]
+### Lab 0
+Set up Windows and Linux remote access.
+
