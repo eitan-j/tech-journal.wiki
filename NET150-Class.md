@@ -1,3 +1,30 @@
+# 10/27/2020
+### TCP/IP
+* Four layers
+* Network interface layer
+  * Physical
+  * Hub, switch
+  * OSI 1-2
+* Internet layer
+  * Addressing and routing
+  * IP, ARP, ICMP, etc.
+  * Router
+  * OSI 3
+* Transport layer
+  * Manages connections
+  * TCP
+    * Creates connection
+    * Resends lost data
+    * Three way handshake
+  * UDP
+    * Sends data
+  * OSI 4
+* Application layer
+  * OSI 5-7
+### DNS
+* Domain Name Server
+  * Translates between human-friendly name and IP addresses
+
 # 10/20/2020
 * Routing is needed for packets to cross multiple routers
 * `tracert` traces route
