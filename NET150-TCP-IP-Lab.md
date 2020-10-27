@@ -36,4 +36,4 @@ The one thing we will be searching for is the DNS (Domain Name Server) query to 
 8. Click on the third and final frame of the handshake.
 * Notice only the ACK bit is set, and the sequence number is set to the starting point of 1. The acknowledgement number is also set to 1 as a starting point. The TCP
 connection is now established, and communication between the source computer and the web server can begin.
-9. Screen Capture your tcp stream window. Just the top portion.
+9. Screen Capture your tcp stream window. Just the top portion. ![](https://github.com/eitan-j/tech-journal/blob/master/TCPstream.png)
