@@ -1,5 +1,6 @@
-### [[Week 9 - Exploring Network Tools| SYS140 Exploring Network Tools]]
-### [[Week 7| SYS140 Week 7 Lab]]
+### [[Week 9 - TCP-View and whois|SYS140 TCPView and whois]]
+### [[Week 9 - Exploring Network Tools|SYS140 Exploring Network Tools]]
+### [[Week 7|SYS140 Week 7 Lab]]
 ### [[Lab 5|SYS140 Lab 5]]
 ### Lab 1
 Translated between decimal, hex, and binary.
