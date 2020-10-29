@@ -1,3 +1,11 @@
+# 10/29/2020
+### Networking
+* Jumbo frames - bigger packets
+* Ethernet - 100m limit
+* VLAN - virtual LAN
+* Ethernet over Power
+* Power over Ethernet
+
 # 10/26/2020
 ### Networking
 * Devices can directly communicate to devices on the same Local Area Network (LAN)
