@@ -1,3 +1,12 @@
+# 11/2/2020
+### Ports
+* Ports - socket
+* cmd `netstat -an` to see ports
+* cmd `netstat -abn` to see ports and processes
+* Unix `lsof`
+* [::1] - IPV6 loopback
+* [::] - IPV6 all ports
+
 # 10/29/2020
 ### Networking
 * Jumbo frames - bigger packets
