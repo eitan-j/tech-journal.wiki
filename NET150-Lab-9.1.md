@@ -11,3 +11,4 @@ No.
 Q2 Why do you think the pings to other networks fail? 2 Points  
 The routers do not have their routing tables set up.  
 Q3  What are the ip route commands for R3? 3 points screenshot
+![test](../../blob/master/R3config.png)
