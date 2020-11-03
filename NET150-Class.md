@@ -1,3 +1,17 @@
+# 11/3/2020
+### Static Routing
+* Routers move packets between networks
+* Routers choose where to route based on IP
+* Routing tables are needed to send to network that is not directly connected
+* Routing table needs
+  * Network address
+  * Subnet mask
+  * Next hop
+  * Physical interface
+* Static routing - hardcoded
+  * Not well scalable
+* `ip route {network destination ip} {destination subnet mask} {next hop IP}`
+
 # 10/27/2020
 ### TCP/IP
 * Four layers
