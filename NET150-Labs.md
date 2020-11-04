@@ -1,3 +1,5 @@
+# [[Lab 9-2|NET150 Lab 9.2]]
+
 # [[Lab 9-1|NET150 Lab 9.1]]
 
 # [[TCP/IP Lab|NET150 TCP/IP Lab]] 
