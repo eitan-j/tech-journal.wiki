@@ -6,3 +6,9 @@ Q1: Include a copy of this table in your submission (4 points)
 | SalesEast   | 154.103.19.0/25   | 255.255.255.128 | 154.103.19.1      | 154.103.19.126     | 154.103.19.1          |
 | FinanceEast | 154.103.19.128/26 | 255.255.255.192 | 154.103.19.129    | 154.103.19.190     | 154.103.19.129        |
 | EAST-WEST   | 192.168.0.0/30    | 255.255.255.252 | 192.168.0.1       | 192.168.0.2        | N/A                   |
+
+Q2: Explain in your own words what is happening when SalesWest1 tries to ping SalesEast.
+* SalesWest1 checks if the IP of SalesWest1 and SalesEast are in the same network, by checking if their network IDs (which can be found by bitwise ANDing the IP address and netmask) are the same
+* SalesWest1 finds the MAC address of the default gateway in it's ARP table, and sends a packet with the destination IP to that MAC address
+* Switch0 receives the packet and finds the port the MAC address is connected to in its CAM table, and forwards the packet through that port
+* West Router receives the packet and searches its routing table for a network that includes the destination IP, and fails
