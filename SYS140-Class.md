@@ -1,3 +1,14 @@
+# 11/5/2020
+### Domain Name System (DNS)
+* Resolves hostnames and IP addresses to each other
+* Uses UDP by default
+* Port 53 by default
+* cmd `ipconfig /displaydns` shows DNS cache
+* When you try to connect to website
+  * Checks for website IP in DNS cache
+  * If not in cache, asks DNS server for website IP
+  * If website not in cache, asks higher DNS server, etc.
+
 # 11/2/2020
 ### Ports
 * Ports - socket
