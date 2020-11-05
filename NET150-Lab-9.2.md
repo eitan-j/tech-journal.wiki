@@ -16,9 +16,9 @@ Q2: Explain in your own words what is happening when SalesWest1 tries to ping Sa
 Q3: Take a screenshot of a successful ping between SalesWest1 and SalesEast, and include it with your submission. (1 point)
 
 Q4: Take a screenshot of a successful ping between FinanceEast and FinanceWest, and include it with your submission. (1 point)
-
+![](https://github.com/eitan-j/tech-journal/blob/master/NET150/Lab%209-2/9-2%201.png)
 Q5: Include in your submission the commands that you entered on the routers to enable connectivity. (2 point)
-
+![](https://github.com/eitan-j/tech-journal/blob/master/NET150/Lab%209-2/9-2%202.png)
 In West Router:
 ```
 enable
