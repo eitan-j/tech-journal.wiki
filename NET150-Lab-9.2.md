@@ -12,3 +12,24 @@ Q2: Explain in your own words what is happening when SalesWest1 tries to ping Sa
 * SalesWest1 finds the MAC address of the default gateway in it's ARP table, and sends a packet with the destination IP to that MAC address
 * Switch0 receives the packet and finds the port the MAC address is connected to in its CAM table, and forwards the packet through that port
 * West Router receives the packet and searches its routing table for a network that includes the destination IP, and fails
+
+Q3: Take a screenshot of a successful ping between SalesWest1 and SalesEast, and include it with your submission. (1 point)
+
+Q4: Take a screenshot of a successful ping between FinanceEast and FinanceWest, and include it with your submission. (1 point)
+
+Q5: Include in your submission the commands that you entered on the routers to enable connectivity. (2 point)
+
+In West Router:
+```
+enable
+config terminal
+ip route 154.103.19.0 255.255.255.128 192.168.0.2
+ip route 154.103.19.128 255.255.255.192 192.168.0.2
+```
+In East Router:
+```
+enable
+config terminal
+ip route 154.103.16.0 255.255.254.0 192.168.0.1
+ip route 154.103.18.0 255.255.255.0 192.168.0.1
+```
