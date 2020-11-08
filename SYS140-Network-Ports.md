@@ -90,3 +90,6 @@ SUBMISSION: Choose each of these profiles and record the nmap commands. Use the 
 | -sV option      | Probe open ports to determine service/version info |
 | -O option       | Enable OS detection                                |
 | --version-light | Limit to most likely probes (intensity 2)          |
+
+Which host on your network has the most network ports open?  (You may see more on your own hosts because you are scanning from it so exclude your system).  
+Why did we start this assignment with a ping scan first?
