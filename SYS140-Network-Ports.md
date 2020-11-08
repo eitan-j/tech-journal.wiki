@@ -33,7 +33,7 @@ SUBMISSION: If you were told the "SCOPE" of your scan is all hosts within the su
 
 SUBMISSION: What is the nmap command displayed in the Command window?
 
-<pre> nmap -sn 192.5.123.1 - 192.5.123.126 - disable </pre>
+<pre> nmap -sn 192.5.123.1-126 </pre>
 
 SUBMISSION: Look at the Nmap Options Summary Page. What does the option –sn specify?
 
