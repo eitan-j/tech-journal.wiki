@@ -22,3 +22,20 @@ Wireless LAN adapter Wi-Fi:
                                        204.13.41.13
                                        204.13.40.14
    NetBIOS over Tcpip. . . . . . . . : Enabled
+</pre>
+SUBMISSION: If you were told the "SCOPE" of your scan is all hosts within the subnet: 192.168.1.32/27, what is the "Host Address Range" you are allowed to scan? Use http://www.subnet-calculator.com/ and enter the IP address and the "27" as the "Mask Bits."  List the range of IP addresses you can scan.  
+
+<pre> 192.168.1.33 - 192.168.1.62 </pre>
+
+SUBMISSION: If you were told the "SCOPE" of your scan is all hosts within the subnet: 192.168.4.0/255.255.255.0, what is the "Host Address Range" you are allowed to scan? Use http://www.subnet-calculator.com/ and enter the IP address and the "255.255.255.0" as the "Subnet Mask." List the range of IP addresses you can scan.
+
+<pre> 192.168.4.1 - 192.168.4.254 </pre>
+
+SUBMISSION: What is the nmap command displayed in the Command window?
+
+<pre> nmap -sn 192.5.123.1 - 192.5.123.126 - disable </pre>
+
+SUBMISSION: Look at the Nmap Options Summary Page. What does the option –sn specify?
+
+<pre> Ping Scan - disable port scan </pre>
+
