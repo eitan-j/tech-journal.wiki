@@ -71,10 +71,14 @@ SUBMISSION: What is the nmap command displayed in the Command window?
 nmap 69.5.123.1-126
 
 SUBMISSION: Click Scan and wait for your scan to complete. Provide a synopsis of your results including:
-1) the number of hosts scanned
-2) the number that are up
-3) how long the scan took
-4) The synopsis for this section must compare the results with the results from above and emphasize any differences. (What differences are there between this scan and the “Quick Scan.”)
+1) the number of hosts scanned  
+N/A
+2) the number that are up  
+N/A
+3) how long the scan took  
+N/A
+4) The synopsis for this section must compare the results with the results from above and emphasize any differences. (What differences are there between this scan and the “Quick Scan.”)  
+N/A
 
 SUBMISSION: Choose each of these profiles and record the nmap commands. Use the Options Summary Page to compare the options used by each.
 
@@ -92,7 +96,7 @@ SUBMISSION: Choose each of these profiles and record the nmap commands. Use the 
 | --version-light | Limit to most likely probes (intensity 2)          |
 
 Which host on your network has the most network ports open?  (You may see more on your own hosts because you are scanning from it so exclude your system).  
-
+N/A
 
 Why did we start this assignment with a ping scan first?
 
