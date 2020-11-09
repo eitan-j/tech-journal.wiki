@@ -1,3 +1,12 @@
+# 11/9/2020
+* Wires in network cables are color coded
+* CIA
+  * Confidentiality
+    * Info is only accessible to authorised user
+  * Integrity
+    * Info can only be modified by authorised user
+  * Availability
+    * Info can be accessed when needed
 # 11/5/2020
 ### Domain Name System (DNS)
 * Resolves hostnames and IP addresses to each other
