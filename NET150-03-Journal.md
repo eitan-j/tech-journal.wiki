@@ -1,10 +1,10 @@
 ## Week 1
 ### Lab 1-1
-* [`ipconfig`](Linux-commands) gives network [info](#test)
-* `ipconfig /all` gives more ip info
-* `ping [addr]` test connectivity to [addr]
-* `tracert [addr]` shows hops to [addr]
-* `nslookup [addr]` requests info for [addr] from DNS
+* [`ipconfig`](Windows-Commands#user-content-networking:~:text=ipconfig,-gives) gives network [info](#test)
+* [`ipconfig /all` gives more ip info
+* [`ping [addr]` test connectivity to [addr]
+* [`tracert [addr]` shows hops to [addr]
+* [`nslookup [addr]` requests info for [addr] from DNS
 * Command prompt
   * Win+R
   * cmd
