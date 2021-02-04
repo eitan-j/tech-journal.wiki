@@ -1,7 +1,7 @@
 This is Eitan's tech journal.
 * NET150-03
-  * [[NET15003 Journal]]
-  * [[NET15003 Documentation]]
+  * [[NET150-03 Journal]]
+  * [[NET150-03 Documentation]]
 
 * ~~NET150~~
   * ~~[[NET150 Labs]]~~
