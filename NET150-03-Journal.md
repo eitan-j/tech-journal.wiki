@@ -13,7 +13,10 @@
 ## Week 2
 ### Lab 2.1
 * Connected to Xubuntu VM
-* Added password to VM
+  * [[https://viewportal.champlain.edu]]
+  * Remote Student VDI
+  * [[https://vcenter01.cyber.local]]
+* [`passwd`](Linux-commands#user-content-user:~:text=passwd) to change password
 * [`whoami`](Linux-commands#user-content-user:~:text=whoami) to show user
 * [`sudo -i`](Linux-commands#user-content-user:~:text=sudo%20%2Di) to become root
 * [`ip addr`](Linux-commands#user-content-networking:~:text=ip%20addr) and [`ifconfig`](Linux-commands#user-content-networking:~:text=ifconfig) for network info
