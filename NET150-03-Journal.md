@@ -18,7 +18,5 @@
 * [`sudo -i`](Linux-commands#user-content-user:~:text=sudo%20%2Di) to become root
 
 * [`ip addr`](Linux-commands#user-content-networking:~:text=ip%20addr) and [`ifconfig`](Linux-commands#user-content-networking:~:text=ifconfig) for network info
-* `ping [addr]` test connectivity to [addr]
+* [`ping [addr]`](Linux-commands#user-content-networking:~:text=ping%20%5Baddr%5D) test connectivity to [addr]
 * [`arp -a`](Linux-commands#user-content-networking:~:text=arp%20%2Da) to show ARP cache
-
-* Looked at ARP cache
