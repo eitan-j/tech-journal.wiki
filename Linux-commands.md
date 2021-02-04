@@ -7,3 +7,4 @@
 ### User
 * `whoami` shows user
 * `sudo -i` to become root
+* `passwd` to change password
