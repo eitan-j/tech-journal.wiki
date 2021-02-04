@@ -1,7 +1,10 @@
 ## Week 1
 ### Lab 1-1
-* Various [[network commands]]
-  * `ipconfig`, `ping`, `tracert`, `nslookup`
+* [`ipconfig`](Linux-commands) gives network [info](#test)
+* `ipconfig /all` gives more ip info
+* `ping [addr]` test connectivity to [addr]
+* `tracert [addr]` shows hops to [addr]
+* `nslookup [addr]` requests info for [addr] from DNS
 * Command prompt
   * Win+R
   * cmd
@@ -12,7 +15,8 @@
 * Connected to Xubuntu VM
 * Added password to VM
 * `whoami` to show user
-* [[network commands]]
+* `sudo` to become root
+* [[Linux commands]]
   * `ip addr`, `ifconfig`
     * ens160 is broadcast
 * Looked at ARP cache
