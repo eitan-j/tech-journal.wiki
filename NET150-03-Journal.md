@@ -12,3 +12,7 @@
   * Enter
 
 ## Week 2
+### Lab 2.1
+* Connected to Xubuntu VM
+* Added password to VM
+* 
