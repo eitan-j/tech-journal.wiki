@@ -12,7 +12,7 @@
 
 ## Week 2
 ### Lab 2.1
-* Connected to Xubuntu VM
+* Connect to Xubuntu VM
   * [[https://viewportal.champlain.edu]]
   * Remote Student VDI
   * [[https://vcenter01.cyber.local]]
