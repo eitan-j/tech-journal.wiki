@@ -14,9 +14,11 @@
 ### Lab 2.1
 * Connected to Xubuntu VM
 * Added password to VM
-* `whoami` to show user
-* `sudo` to become root
-* [[Linux commands]]
-  * `ip addr`, `ifconfig`
-    * ens160 is broadcast
+* [`whoami`](Linux-commands#user-content-user:~:text=whoami) to show user
+* [`sudo -i`](Linux-commands#user-content-user:~:text=sudo%20%2Di) to become root
+
+* [`ip addr`](Linux-commands#user-content-networking:~:text=ip%20addr) and [`ifconfig`](Linux-commands#user-content-networking:~:text=ifconfig) for network info
+* `ping [addr]` test connectivity to [addr]
+* [`arp -a`](Linux-commands#user-content-networking:~:text=arp%20%2Da) to show ARP cache
+
 * Looked at ARP cache
