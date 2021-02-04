@@ -1,1 +1,2 @@
-* [[Network Commands]]
+* [[Windows Commands]]
+* [[Linux Commands]]
