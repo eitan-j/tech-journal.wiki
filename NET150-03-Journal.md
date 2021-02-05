@@ -1,4 +1,5 @@
 ## Week 1
+
 ### Lab 1-1
 * [`ipconfig`](Windows-Commands#user-content-networking:~:text=ipconfig,-gives) gives network info
 * [`ipconfig /all`](Windows-Commands#user-content-networking:~:text=ipconfig%20%2Fall) gives more ip info
@@ -11,6 +12,7 @@
   * Enter
 
 ## Week 2
+
 ### Lab 2.1
 * Connect to Xubuntu VM
   * [[https://viewportal.champlain.edu]]
@@ -23,3 +25,9 @@
 * [`ip addr`](Linux-commands#user-content-networking:~:text=ip%20addr) and [`ifconfig`](Linux-commands#user-content-networking:~:text=ifconfig) for network info
 * [`ping [addr]`](Linux-commands#user-content-networking:~:text=ping%20%5Baddr%5D) test connectivity to [addr]
 * [`arp -a`](Linux-commands#user-content-networking:~:text=arp%20%2Da) to show ARP cache
+
+### Lab 2.2
+* Installed wireshark
+  * [[Installing programs on Xubuntu]]
+* Added eitan to wireshark group
+* Relogged
