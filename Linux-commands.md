@@ -8,3 +8,7 @@
 * `whoami` shows user
 * `sudo -i` to become root
 * `passwd` to change password
+
+### Application
+* `apt install [program]` - installs [program]
+  * adding `-y` to the end auto accepts any prompt
