@@ -28,6 +28,6 @@
 
 ### Lab 2.2
 * Installed wireshark
-  * [[Installing programs on Xubuntu]]
+  * [`apt install [program] -y`](Linux-commands#user-content-application:~:text=apt%20install) to install program
 * Added eitan to wireshark group
 * Relogged
