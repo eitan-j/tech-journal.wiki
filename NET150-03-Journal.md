@@ -31,3 +31,4 @@
   * [`apt install [program] -y`](Linux-commands#user-content-application:~:text=apt%20install) to install program
 * Added eitan to wireshark group
 * Relogged
+* Used wireshark
