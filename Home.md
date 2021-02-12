@@ -1,4 +1,8 @@
 This is Eitan's tech journal.
+
+* SEC250
+  * [[SEC250 Notes etc.]]
+
 * NET150-03
   * [[NET150-03 Journal]]
   * [[NET150-03 Documentation]]
