@@ -32,3 +32,7 @@
 * Added eitan to wireshark group
 * Relogged
 * Used wireshark
+
+### Lab 4.1
+* Assigned [IP addresses](Packet-Tracer#assign-ip-address-to-pc) and [gateway addresses](Packet-Tracer#assign-default-gateway-to-pc) to PCs
+* [Assigned IP addresses to switch](Packet-Tracer#assign-ip-address-to-switch)
