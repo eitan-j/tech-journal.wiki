@@ -41,5 +41,5 @@
 * [Switch CLI](Packet-Tracer#switch-cli)
 
 ### Lab 4.3
-* Used [simulation mode](`Packet-Tracer#simulation-mode)
+* Used [simulation mode](Packet-Tracer#simulation-mode)
 * [Saved router config](Packet-Tracer#save-router-config-in-nvram)
