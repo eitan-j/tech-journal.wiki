@@ -11,7 +11,7 @@
 * Enter default gateway IP address
 * Default gateway should be IP address of connection to network switch
 
-## Assign IP address to switch
+### Assign IP address to switch
 * Click switch icon
 * Click Config
 * Click desired interface
