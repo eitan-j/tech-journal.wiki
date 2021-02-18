@@ -24,4 +24,19 @@
 * `switch(config)#` is config mode
 * `exit` to exit config mode
 * `enable` to enter admin mode
-* `switch#show mac-address table` to show MAC address table
+* `show mac-address table` to show MAC address table
+
+### Router CLI
+* `copy running-config startup-config` to save config in NVRAM
+
+### Simulation Mode
+* Click Simulation button
+* Click Show All/None
+* Click Edit Filters
+* Choose desired protocols
+
+### Save router config in NVRAM
+* Click router icon
+* Click Config
+* Click Save
+* Equivalent command is `copy running-config startup-config`
