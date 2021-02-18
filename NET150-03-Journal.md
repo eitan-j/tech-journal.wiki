@@ -36,3 +36,10 @@
 ### Lab 4.1
 * Assigned [IP addresses](Packet-Tracer#assign-ip-address-to-pc) and [gateway addresses](Packet-Tracer#assign-default-gateway-to-pc) to PCs
 * [Assigned IP addresses to switch](Packet-Tracer#assign-ip-address-to-switch)
+
+### Lab 4.2
+* [Switch CLI](Packet-Tracer#switch-cli)
+
+### Lab 4.3
+* Used [simulation mode](`Packet-Tracer#simulation-mode)
+* [Saved router config](Packet-Tracer#save-router-config-in-nvram)
