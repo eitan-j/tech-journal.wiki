@@ -5,7 +5,7 @@
   * right click, Properties
 * find hash
   * open command prompt
-  * `CertUtil -hashfile <file> MD5`
+  * `CertUtil -hashfile <file> MD5` # TODO: use md5sum
 * write in Meta.txt
   * format `Name,Bytes,MD5;`
 * Use UNIX
