@@ -50,4 +50,4 @@
 * Notes
   * Remember to [save NVRAM](Packet-Tracer#save-router-config-in-nvram) before restarting
   * Packet tracer will _sometimes_ automatically guess the correct Subnet Mask
-  * Remem
+  * Remember to turn on router interfaces
