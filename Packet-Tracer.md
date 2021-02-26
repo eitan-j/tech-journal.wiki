@@ -40,3 +40,12 @@
 * Click Config
 * Click Save
 * Equivalent command is `copy running-config startup-config`
+
+### Add component
+* Click device icon
+* Save device config if needed
+* Physical
+* Click power switch/button
+* Click desired component
+* Drag component into desired slot
+* Click power switch/button
