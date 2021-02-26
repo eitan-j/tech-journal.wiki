@@ -43,3 +43,6 @@
 ### Lab 4.3
 * Used [simulation mode](Packet-Tracer#simulation-mode)
 * [Saved router config](Packet-Tracer#save-router-config-in-nvram)
+
+### Lab 5.2
+* [Spreadsheet](https://docs.google.com/spreadsheets/d/1AwLTwva0lfN9g6fDQ5kiRPvvarY1v1vVf4L8U4WxFKc)
