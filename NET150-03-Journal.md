@@ -46,7 +46,8 @@
 
 ### Lab 5.2
 * [Spreadsheet](https://docs.google.com/spreadsheets/d/1AwLTwva0lfN9g6fDQ5kiRPvvarY1v1vVf4L8U4WxFKc)
+* [Added serial ports to routers](Packet-Tracer#add-component)
 * Notes
-  * Remember to save NVRAM before restarting
+  * Remember to [save NVRAM](Packet-Tracer#save-router-config-in-nvram) before restarting
   * Packet tracer will _sometimes_ automatically guess the correct Subnet Mask
   * Remem
