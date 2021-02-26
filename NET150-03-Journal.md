@@ -46,3 +46,7 @@
 
 ### Lab 5.2
 * [Spreadsheet](https://docs.google.com/spreadsheets/d/1AwLTwva0lfN9g6fDQ5kiRPvvarY1v1vVf4L8U4WxFKc)
+* Notes
+  * Remember to save NVRAM before restarting
+  * Packet tracer will _sometimes_ automatically guess the correct Subnet Mask
+  * Remem
