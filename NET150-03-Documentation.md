@@ -2,3 +2,4 @@
 * [[Linux Commands]]
 * [[Add user in Xubuntu]]
 * [[Packet Tracer]]
+* [[Terminology]]
