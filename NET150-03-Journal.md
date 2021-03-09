@@ -59,5 +59,5 @@
 ## Week 6
 
 ### Lab 6.1
-* Modified previous network with VLSM
-* Used RIP V2 routing
+* Modified previous network with [VLSM](Terminology#vlsm)
+* Switched to RIP v2
