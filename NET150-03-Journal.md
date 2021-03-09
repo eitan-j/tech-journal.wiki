@@ -55,3 +55,9 @@
   * Remember to [save NVRAM](Packet-Tracer#save-router-config-in-nvram) before restarting
   * Packet tracer will _sometimes_ automatically guess the correct Subnet Mask
   * Remember to turn on router interfaces
+
+## Week 6
+
+### Lab 6.1
+* Modified previous network with VLSM
+* Used RIP V2 routing
