@@ -19,9 +19,9 @@
 * IP address should be the same as the default gateway of the connected device
 
 ### Switch CLI
-* `switch>` is non-admin mode
-* `switch#` is admin mode
-* `switch(config)#` is config mode
+* `hostname>` is non-admin mode
+* `hostname#` is admin mode
+* `hostname(config)#` is config mode
 * `exit` to exit config mode
 * `enable` to enter admin mode
 * `show mac-address table` to show MAC address table
@@ -49,3 +49,12 @@
 * Click desired component
 * Drag component into desired slot
 * Click power switch/button
+
+### Enable RIP v2
+* Click router icon
+* Click CLI
+* `enable`
+* `config t`
+* `router rip`
+* `version 2`
+* `network ipaddress`
