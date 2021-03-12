@@ -60,7 +60,7 @@
 
 ## Lab 6.1
 * Modified previous network with [VLSM](Terminology#vlsm)
-* Switched to RIP v2
+* Switched to [RIP v2](Packet-Tracer#enable-rip-v2)
 
 ## Lab 6.2
 #### Pt 1
