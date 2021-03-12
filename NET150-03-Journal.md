@@ -1,6 +1,6 @@
-## Week 1
+# Week 1
 
-### Lab 1-1
+## Lab 1-1
 * [`ipconfig`](Windows-Commands#user-content-networking:~:text=ipconfig,-gives) gives network info
 * [`ipconfig /all`](Windows-Commands#user-content-networking:~:text=ipconfig%20%2Fall) gives more ip info
 * [`ping [addr]`](Windows-Commands#user-content-networking:~:text=ping%20%5Baddr%5D) test connectivity to [addr]
@@ -11,9 +11,9 @@
   * cmd
   * Enter
 
-## Week 2
+# Week 2
 
-### Lab 2.1
+## Lab 2.1
 * Connect to Xubuntu VM
   * [[https://viewportal.champlain.edu]]
   * Remote Student VDI
@@ -26,29 +26,29 @@
 * [`ping [addr]`](Linux-commands#user-content-networking:~:text=ping%20%5Baddr%5D) test connectivity to [addr]
 * [`arp -a`](Linux-commands#user-content-networking:~:text=arp%20%2Da) to show ARP cache
 
-### Lab 2.2
+## Lab 2.2
 * Installed wireshark
   * [`apt install [program] -y`](Linux-commands#user-content-application:~:text=apt%20install) to install program
 * Added eitan to wireshark group
 * Relogged
 * Used wireshark
 
-## Week 4
+# Week 4
 
-### Lab 4.1
+## Lab 4.1
 * Assigned [IP addresses](Packet-Tracer#assign-ip-address-to-pc) and [gateway addresses](Packet-Tracer#assign-default-gateway-to-pc) to PCs
 * [Assigned IP addresses to switch](Packet-Tracer#assign-ip-address-to-switch)
 
-### Lab 4.2
+## Lab 4.2
 * [Switch CLI](Packet-Tracer#switch-cli)
 
-### Lab 4.3
+## Lab 4.3
 * Used [simulation mode](Packet-Tracer#simulation-mode)
 * [Saved router config](Packet-Tracer#save-router-config-in-nvram)
 
-## Week 5
+# Week 5
 
-### Lab 5.2
+## Lab 5.2
 * [Spreadsheet](https://docs.google.com/spreadsheets/d/1AwLTwva0lfN9g6fDQ5kiRPvvarY1v1vVf4L8U4WxFKc)
 * [Added serial ports to routers](Packet-Tracer#add-component)
 * Notes
@@ -56,8 +56,36 @@
   * Packet tracer will _sometimes_ automatically guess the correct Subnet Mask
   * Remember to turn on router interfaces
 
-## Week 6
+# Week 6
 
-### Lab 6.1
+## Lab 6.1
 * Modified previous network with [VLSM](Terminology#vlsm)
 * Switched to RIP v2
+
+## Lab 6.2
+#### Pt 1
+* I actually got the table spot on
+* I did mess up converting the manufacturing network CIDR to netmask
+#### Pt 2
+* Assigned IP and netmask to computers
+* Manufacturing network mask was wrong
+  * Fixed
+* Enabled RIP v2 on both routers
+* NA router didn't have enough ethernet ports
+  * Added RJ45 port module to NA router
+* Integrated ethernet connections were not connecting at all
+  * Added RJ45 port module to Mumbai router
+  * I later realized that I just forgot to turn their interfaces on
+* Module-added connections could not be assigned IP addresses
+  * The module I added was actually for "switching ports"
+  * The routers I had chosen didn't have any modules that added layer 3 ports
+  * Replaced both routers with ones that supported layer 3 ports
+    * I didn't need to replace the Mumbai router, but I did
+* Reconfigured new routers
+* All computer pings failed
+  * Packet was being sent to MAC address of old router
+  * Reset ARP cache
+* Pings between the two locations failed
+  * I forget to enable RIP v2 on Mumbai router
+* Pings between the two locations still failed
+  * It just started working after awhile without me doing anything???
