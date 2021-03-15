@@ -89,3 +89,4 @@
   * I forget to enable RIP v2 on Mumbai router
 * Pings between the two locations still failed
   * It just started working after awhile without me doing anything???
+    * Only the first ping fails, subsequent pings work
