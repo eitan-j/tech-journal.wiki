@@ -90,3 +90,9 @@
 * Pings between the two locations still failed
   * It just started working after awhile without me doing anything???
     * Only the first ping fails, subsequent pings work
+
+# Week 9
+
+## Lab 9.1
+* Static Routing
+* Pings sometimes seem to fail on first try and work subsequently
