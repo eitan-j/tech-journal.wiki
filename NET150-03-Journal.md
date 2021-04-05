@@ -96,3 +96,9 @@
 ## Lab 9.1
 * Static Routing
 * Pings sometimes seem to fail on first try and work subsequently
+
+# Week 10
+
+## Lab 10.1
+* Used [RIP v2](Packet-Tracer#enable-rip-v2)
+* This seems like the same stuff we've already done in week 6
