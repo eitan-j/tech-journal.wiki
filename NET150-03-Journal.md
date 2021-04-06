@@ -102,3 +102,7 @@
 ## Lab 10.1
 * Used [RIP v2](Packet-Tracer#enable-rip-v2)
 * This seems like the same stuff we've already done in week 6
+
+## Lab 10.2
+* More RIP v2
+* Similar to Lab 10.1
