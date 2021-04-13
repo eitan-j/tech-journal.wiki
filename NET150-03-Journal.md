@@ -106,3 +106,8 @@
 ## Lab 10.2
 * More RIP v2
 * Similar to Lab 10.1
+
+# Week 11
+
+## Lab 11.1
+* Set up VLANs
