@@ -10,5 +10,9 @@
 * `passwd` to change password
 
 ### Application
-* `apt install [program]` - installs [program]
+* `apt install [program]` installs [program]
   * adding `-y` to the end auto accepts any prompt
+
+### DHCP
+* `dhclient -r` releases DHCP IP address
+* `dhclient` get new DHCP IP
