@@ -111,3 +111,9 @@
 
 ## Lab 11.1
 * Set up VLANs
+
+# Week 12
+
+## Lab 12.1
+* [DHCP commands in Linux](https://github.com/eitan-j/tech-journal/wiki/Linux-commands#dhcp)
+* [How DHCP works](https://github.com/eitan-j/tech-journal/wiki/DORA)
