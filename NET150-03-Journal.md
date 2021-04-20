@@ -132,3 +132,25 @@
   * It has a text on the right that says "Help..." as if it's a button or link, but it's just normal text
   * I could not find any way to access a CLI
   * Basically I just hate this GUI
+
+## Assignment 12.2
+* My network is currently using a /27 mask, which allows a maximum of 30 hosts
+  * During the day, there should be around 100-150 devices on this network, so this should not be working
+  * I looked at my phone, and it's on a different network, even though it's on the same network
+  * Using an android terminal emulator (isn't it cool that that exists!), I found that my phone is on 69.5.123.0/25
+    * This is what I remember the computer also being on before
+  * At this point I have pieced it together in my head
+### What happened
+* Prior to around a month ago, we were just on the /25 network
+  * This only has room for 126 hosts
+    * This allowed most, but not all devices to connect simultaneously
+    * During peak hours, one could sometimes not connect
+    * At any time, it would take a few seconds to a few minutes to connect to the network
+    * People complained about this
+* Someone got us more IP addresses
+  * They probably couldn't just increase to a /24 because 69.5.123.128/25 is probably already allocated to somebody else
+    * So they gave us a non-adjacent IP range
+* I just realized that my laptop has always connected to the internet instantly since around a month ago
+* The two different subnets probably won't effect anything, other than allowing more hosts
+* Now the network can handle 156 hosts, which should be enough
+  * It's also possible that there is another subnet that I'm unaware of, but that wouldn't make sense to do.
