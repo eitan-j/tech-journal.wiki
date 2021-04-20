@@ -117,3 +117,18 @@
 ## Lab 12.1
 * [DHCP commands in Linux](https://github.com/eitan-j/tech-journal/wiki/Linux-commands#dhcp)
 * [How DHCP works](https://github.com/eitan-j/tech-journal/wiki/DORA)
+
+## Lab 12.2
+* Set up wireless network
+* I spent a long time troubleshooting
+  * The issue was that I didn't configure the network subnet
+* I think the GUI of the wireless router is really bad
+  * The IP address fields are all split so you have to press <kbd>tab</kbd> to get to the next field
+  * The subnet mask is entered using a drop down menu
+  * Saving  
+    * The save button is not visible on the screen by default
+    * It allows you to exit a page without saving without any prompt
+  * In the top submenus, the active page is white while the disabled pages are light gray, and the other pages are black on dark blue
+  * It has a text on the right that says "Help..." as if it's a button or link, but it's just normal text
+  * I could not find any way to access a CLI
+  * Basically I just hate this GUI
