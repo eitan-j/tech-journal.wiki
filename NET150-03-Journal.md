@@ -154,3 +154,12 @@
 * The two different subnets probably won't effect anything, other than allowing more hosts
 * Now the network can handle 156 hosts, which should be enough
   * It's also possible that there is another subnet that I'm unaware of, but that wouldn't make sense to do.
+
+# Week 14
+
+## Lab 14.1
+
+* Messed around with ftp
+* Newer versions of Firefox have ftp disabled, and need to have a setting changed
+  * Future versions of Firefox are planned to remove ftp altogether
+* [test](Linux-commands#ftp)
