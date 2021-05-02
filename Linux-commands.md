@@ -18,3 +18,11 @@
 * `dhclient` get new DHCP IP
 
 ### FTP
+* `ftp addr`
+* option `-i` "Turns off interactive prompting during multiple file transfers."
+  * Not sure if this is relevant
+* `put filename` to put file
+* `ls` lists files and folders
+* `get filename` to get file
+* `passive` to enter passive mode
+  * passive mode makes all inbound traffic to port 21
