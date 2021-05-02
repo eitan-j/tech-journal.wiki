@@ -16,3 +16,5 @@
 ### DHCP
 * `dhclient -r` releases DHCP IP address
 * `dhclient` get new DHCP IP
+
+### FTP
