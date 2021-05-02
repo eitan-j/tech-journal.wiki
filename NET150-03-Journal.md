@@ -159,7 +159,8 @@
 
 ## Lab 14.1
 
-* Messed around with ftp
-* Newer versions of Firefox have ftp disabled, and need to have a setting changed
+* Messed around with FTP
+* Newer versions of Firefox have FTP disabled, and need to have a setting changed
   * Future versions of Firefox are planned to remove ftp altogether
-* [test](Linux-commands#ftp)
+* FTP is very not secure
+* [FTP commands](Linux-commands#ftp)
