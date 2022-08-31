@@ -13,4 +13,8 @@
 * Launch vSphere Client (HTML5)
 * login with first.last@cyber
 
-### 
+### Making snapshots
+* Make sure the selected server is powered off
+* Go to snapshots tab
+* Click take snapshot
+* **Each server can only have one snapshot at a time**
