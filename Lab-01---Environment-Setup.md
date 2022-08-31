@@ -1,3 +1,3 @@
-### Setting up vSphere
+## Setting up vSphere
 
-# Step 1
+### Step 1
