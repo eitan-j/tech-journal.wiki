@@ -4,3 +4,4 @@
 * Select More Choices -> Use a different account
 * Login with cyber.local account
 * Press Yes
+* Make sure to log out once done
