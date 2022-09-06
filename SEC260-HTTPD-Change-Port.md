@@ -5,4 +5,4 @@
 ### Change firewall
 * `firewall-cmd --permanent --add-port=8008/tcp`
 * `firewall-cmd --permanent --remove-port=80/tcp`
-* `firewall-cmd --reload
+* `firewall-cmd --reload`
