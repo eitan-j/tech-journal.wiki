@@ -31,5 +31,7 @@
 * `firewall-cmd --permanent --add-port=80/tcp`
 * `firewall-cmd --reload`
 * `firewall-cmd --query-port=80/tcp` should return yes
+* `systemctl enable httpd`
+* `systemctl start httpd`
 * `systemctl status httpd`
 * `curl http://192.168.7.152 | grep "working properly"`
