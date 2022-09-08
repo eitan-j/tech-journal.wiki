@@ -1,4 +1,6 @@
 ### Week 2
+* [[HTTP Headers|SEC260 HTTP Headers]]
+* [[Telnet, NC, CURL and HTTP|SEC260 Telnet, NC, CURL and HTTP]]
 * [[HTTPD-Change Port|SEC260 HTTPD Change Port]]
 * [[HTML Links and URL-Class Lab|SEC260 HTML Links and URL]]
 ### Week 1
