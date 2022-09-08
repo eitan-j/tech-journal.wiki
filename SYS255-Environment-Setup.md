@@ -48,7 +48,7 @@
 * Deselect "User must..."
 * Select "Password never expires"
 * Click Users -> eitan.jacobsohn-loc -> Member Of -> Add...
-* enter `WKS01-EITAN\Administrators` -> OK -> OK
+* enter `WKS01-EITAN\Administrators` -> OK x2
 * Log out and log into new account
 ### Setup Network (Windows 10)
 * Control Panel -> Network and Internet -> Network and Sharing Center -> Ethernet0 -> Properties
@@ -63,13 +63,13 @@
 * `10.0.5.2` in browser
 * Continue even if browser gives a warning
 * Sign in
-* Next -> Next
+* Next x2
 * Set hostname to `fw1-eitan`
 * Set domain to `eitan.local`
 * Set Primary DNS to `8.8.8.8`
-* Next -> Next
+* Next x2
 * Uncheck "Block private networks from entering via WAN"
-* Next -> Next
+* Next x2
 * Set admin password
 * Next -> Reload
 
