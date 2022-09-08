@@ -12,4 +12,10 @@
 * OK -> Close
 * Computer name -> Change... -> `ad01-eitan` -> OK -> OK
 * Restart
+* Server Manager
+* Manage -> Add Roles and Features -> Next -> Next -> Next
+* Check Active Directory Domain Services -> Add Features
+* Next -> Next -> Next
+* Check "Restart the destination server automatically if required" -> Yes
+* Install
 * Wait
