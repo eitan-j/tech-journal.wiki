@@ -8,7 +8,7 @@
 * `GET / HTTP/1.1`
 * `Host: 192.168.7.168`
 * `<ENTER>`
-* Note: `GET /` by itself also works, only with Telnet, but I'm not sure why
+* Note: `GET /` by itself with no host line also works, only with Telnet, but I'm not sure why
 ### Netcat
 * `nc 192.168.7.168 8008 -C`
   * `-C` is needed for CRLF
