@@ -11,7 +11,7 @@
 ### Netcat
 * `nc 192.168.7.168 8008 -C`
   * `-C` is needed for CRLF
-* `GET / HTTP/1.1`
+* `OPTIONS / HTTP/1.1`
 * `Host: 192.168.7.168`
 * `<ENTER>`
 ### Curl
