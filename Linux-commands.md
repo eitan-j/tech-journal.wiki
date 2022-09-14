@@ -28,16 +28,29 @@
 * `passive` to enter passive mode
   * passive mode makes all inbound traffic to port 21
 
-### Directories and files
+### Directories
 * `cd` to change directory
   * `cd` by itself will go to home directory
   * `cd x` will go to file x
     * \x is a absolute directory
   * `cd --` to go to last directory
   * `cd ..` to go up a directory
-* `cat x` to view x file
 * `ls` to list files
   * `ls -a` to list hidden files
+
+### Files
+* `cat x` to view x file
+* `cp x y` to copy x to y
+* `rm x` to remove x
+  * `rm -r x` to remove x directory and all in it
+
+### General/Meta
+* `!!` is your last command
+  * `sudo !!` to run last command as root
+* `man x` to show manual for x command
+* `history` to show bash history
+  * `history -c` to clear history
+* `x | grep y` to search for y in the output of command x
 
 ### Fun
 * `cbonsai`
