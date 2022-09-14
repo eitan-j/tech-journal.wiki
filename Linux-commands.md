@@ -7,6 +7,7 @@
 ### User
 * `whoami` shows user
 * `sudo -i` to become root
+* `sudo x` to run x as root
 * `passwd` to change password
 
 ### Application
@@ -26,3 +27,22 @@
 * `get filename` to get file
 * `passive` to enter passive mode
   * passive mode makes all inbound traffic to port 21
+
+### Directories and files
+* `cd` to change directory
+  * `cd` by itself will go to home directory
+  * `cd x` will go to file x
+    * \x is a absolute directory
+  * `cd --` to go to last directory
+  * `cd ..` to go up a directory
+* `cat x` to view x file
+* `ls` to list files
+  * `ls -a` to list hidden files
+
+### Fun
+* `cbonsai`
+* `cowsay x` to make cow say x
+* `cmatrix`
+* `fortune` for fortune
+* `lolcat x` to view x file with rainbows
+* `asciiquarium`
