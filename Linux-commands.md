@@ -1,7 +1,8 @@
 ### Networking
 * `ip addr` gives network info
-* `ifconfig` gives network info
-* `ping [addr]` test connectivity to [addr]
+* `ifconfig` gives network info (old)
+* `ping x` test connectivity to x
+  * add `-c1` to ping once
 * `arp -a` shows ARP cache
 
 ### User
@@ -9,9 +10,10 @@
 * `sudo -i` to become root
 * `sudo x` to run x as root
 * `passwd` to change password
+* `exit` to exit
 
-### Application
-* `apt install [program]` installs [program]
+### Installing
+* `apt install [program]` installs [program] (Debian based)
   * adding `-y` to the end auto accepts any prompt
 
 ### DHCP
@@ -37,6 +39,7 @@
   * `cd ..` to go up a directory
 * `ls` to list files
   * `ls -a` to list hidden files
+* `pwd` for current directory
 
 ### Files
 * `cat x` to view x file
