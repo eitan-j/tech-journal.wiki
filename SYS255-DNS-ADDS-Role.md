@@ -42,7 +42,7 @@
 * Right click ad01-eitan -> Properties
 * Uncheck and recheck "Update associated pointer record"
 * OK
-* Do the same with fw01-eitan
+* Do the same with ws01-eitan
 * Close
 * AD DS
 * Right click AD01-EITAN -> Active Directory Users and Computers
