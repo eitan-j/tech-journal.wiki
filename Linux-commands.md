@@ -50,6 +50,7 @@
 ### General/Meta
 * `!!` is your last command
   * `sudo !!` to run last command as root
+* `fuck` to fix last command
 * `man x` to show manual for x command
 * `history` to show bash history
   * `history -c` to clear history
