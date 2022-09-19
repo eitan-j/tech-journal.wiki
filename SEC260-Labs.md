@@ -1,3 +1,5 @@
+### Week 4
+* [[Cert Authority Lab Prep|SEC260 Cert Authority Lab Prep]]
 ### Week 2
 * [[HTTP Headers|SEC260 HTTP Headers]]
 * [[Telnet, NC, CURL and HTTP|SEC260 Telnet, NC, CURL and HTTP]]
