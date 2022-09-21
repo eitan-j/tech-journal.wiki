@@ -1,3 +1,4 @@
+### [[Securing SSH|SYS255 Securing SSH]]
 ### [[Lab 4 - DHCP|SYS255 DHCP]]
 ### [[Lab 03 - Linux|SYS255 Linux]]
 ### [[Lab 02 - DNS + ADDS Role|SYS255 DNS ADDS Role]]
