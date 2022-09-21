@@ -8,7 +8,7 @@
 * Open PuTTY
 * In host name enter `dhcp01-eitan` -> Open -> Accept
 * Login
-### DHCP
+### DHCP server
 * `yum install dhcp`
 * `nano /etc/dhcp/dhcpd.conf`
   * Make sure in root
@@ -22,3 +22,13 @@ subnet 10.0.5.0 netmask 255.255.255.0 {
         range 10.0.5.100 10.0.5.150;
 }
 ```
+* `systemctl enable --now dhcpd`
+* `systemctl status dhcpd` to check
+* `firewall-cmd --add-service=dhcp --permanent`
+* `firewall-cmd --reload`
+* `firewall-cmd --list-all` to check
+* `exit`
+### DHCP client
+* Switch to wks01-eitan
+* Get to IPv4 Properties
+* Select "Obtain ... automatically" x2 -> OK
