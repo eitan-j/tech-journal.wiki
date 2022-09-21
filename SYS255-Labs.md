@@ -1,3 +1,4 @@
+### [[Linux File Permissions|SYS255 Linux File Permissions]]
 ### [[Securing SSH|SYS255 Securing SSH]]
 ### [[Lab 4 - DHCP|SYS255 DHCP]]
 ### [[Lab 03 - Linux|SYS255 Linux]]
