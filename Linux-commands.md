@@ -19,7 +19,8 @@
 * `usermod -aG [group] [user]` to add [user] to group]
   * -aG for append Group
 * `chgrp [group] [file]` to change [file] to [group]
-* `chown [user] [file]` to change [file] ownership to [user]
+* `chown [user]:[group] [file]` to change [file] ownership to [user]
+  * [group] is optional
 * `chmod [who][what][which] [dir]`
   * The [who][what][which] can be repeated with a comma in between
   * [who] is who you will apply this to
