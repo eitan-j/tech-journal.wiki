@@ -29,7 +29,7 @@
   * [which] is which permissions to change
     * `r` for read, `w` for write, `x` for execute
       * Multiple can be used at once
-  * [who][what][which]` can be replaced with [owner][group][other]
+  * `[who][what][which]` can be replaced with `[owner][group][other]`
     * Each of these is a single digit base 10 representation of a three digit base 2 number
       * The first bit is for read, second is for write, third is for execute
 
