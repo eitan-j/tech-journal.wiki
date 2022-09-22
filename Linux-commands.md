@@ -18,7 +18,8 @@
 * `groupdel [group]` to delete [group]
 * `usermod -aG [group] [user]` to add [user] to group]
   * -aG for append Group
-* `chgrp [group] [dir]` to change [dir] to [group]
+* `chgrp [group] [file]` to change [file] to [group]
+* `chown [user] [file]` to change [file] ownership to [user]
 * `chmod [who][what][which] [dir]`
   * The [who][what][which] can be repeated with a comma in between
   * [who] is who you will apply this to
@@ -68,6 +69,7 @@
 * `cp [file1] [file2]` to copy [file1] to [file2]
 * `rm [file]` to remove [file]
   * `rm -r [dir]` to remove [dir] and all in it
+* `touch [file]` to create [file]
 
 ### General/Meta
 * `!!` is your last command
