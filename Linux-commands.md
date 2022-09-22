@@ -18,7 +18,7 @@
 * `groupdel [group]` to delete [group]
 * `usermod -aG [group] [user]` to add [user] to group]
   * -aG for append Group
-* `chgroup [group] [dir]` to change [dir] to [group]
+* `chgrp [group] [dir]` to change [dir] to [group]
 * `chmod [who][what][which] [dir]`
   * The [who][what][which] can be repeated with a comma in between
   * [who] is who you will apply this to
