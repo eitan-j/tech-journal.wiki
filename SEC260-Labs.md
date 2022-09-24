@@ -1,4 +1,5 @@
 ### Week 4
+* [[Certificate Authority Lab|SEC260 Certificate Authority Lab]]
 * [[Cert Authority Lab Prep|SEC260 Cert Authority Lab Prep]]
 ### Week 2
 * [[HTTP Headers|SEC260 HTTP Headers]]
