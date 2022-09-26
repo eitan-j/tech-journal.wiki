@@ -1,0 +1,1 @@
+* [[setup server|https://github.com/eitan-j/tech-journal/wiki/SEC260-Simple-Web-Server-CentOS#setup-server]]
