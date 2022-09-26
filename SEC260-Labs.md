@@ -1,3 +1,5 @@
+### Week 5
+* [[Configuring Apache for HTTPS|SEC260 Configuring Apache for HTTPS]]
 ### Week 4
 * [[Certificate Authority Lab|SEC260 Certificate Authority Lab]]
 * [[Cert Authority Lab Prep|SEC260 Cert Authority Lab Prep]]
