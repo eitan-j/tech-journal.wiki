@@ -7,6 +7,11 @@ This is simple but I'm writing it down in case it resets or something.
 * `rm -r ~/.cache/thumbnails/*`
 * I have not done anything useful
 * just switch to a different file manager
+* It's still not working
+* I think it's something with mkv files
+* TODO
+  * try to install kffmpegthumbnailer again
+* g'nite
 
 ### Testing
 * /usr/share/thumbnailers/ffmpegthumbnailer.thumbnailer is definitely responsible for thumbnailing
