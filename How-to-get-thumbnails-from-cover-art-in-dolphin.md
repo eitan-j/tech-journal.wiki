@@ -9,6 +9,8 @@ This is simple but I'm writing it down in case it resets or something.
 ### Testing
 * /usr/share/thumbnailers/ffmpegthumbnailer.thumbnailer is definitely responsible for thumbnailing
   * renaming it to ffmpegthumbnailer.thumbnailer.bak makes thumbnails stop showing up
+* /usr/share/thumbnailers/ffmpegthumbnailer.thumbnailer does nothing
+  * it can be removed without any effect
 * No video thumbnails appering
   * Video not in from previews settings page
     * Added ,ffmpegthumbs to /home/user/.config/dolphinrc
