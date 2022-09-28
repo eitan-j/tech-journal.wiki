@@ -5,6 +5,7 @@ This is simple but I'm writing it down in case it resets or something.
 * remove -f just because i don't like the movie strip effect
 * close file browser
 * `rm -r ~/.cache/thumbnails/*`
+* I have not done anything useful
 
 ### Testing
 * /usr/share/thumbnailers/ffmpegthumbnailer.thumbnailer is definitely responsible for thumbnailing
