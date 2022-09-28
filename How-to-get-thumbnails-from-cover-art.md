@@ -9,3 +9,4 @@ This is simple but I'm writing it down in case it resets or something.
 ### Testing
 * /usr/share/thumbnailers/ffmpegthumbnailer.thumbnailer is definitely responsible for thumbnailing
   * renaming it to ffmpegthumbnailer.thumbnailer.bak makes thumbnails stop showing up
+* added ,ffmpegthumbs to /home/user/.config/dolphinrc
