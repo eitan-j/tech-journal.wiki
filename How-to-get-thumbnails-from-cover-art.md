@@ -3,3 +3,9 @@ This is simple but I'm writing it down in case it resets or something.
 * edit /usr/share/thumbnailers/ffmpegthumbnailer.thumbnailer
 * add -m
 * remove -f just because i don't like the movie strip effect
+* close file browser
+* `rm -r ~/.cache/thumbnails/*`
+
+### Testing
+* /usr/share/thumbnailers/ffmpegthumbnailer.thumbnailer is definitely responsible for thumbnailing
+  * renaming it to ffmpegthumbnailer.thumbnailer.bak makes thumbnails stop showing up
