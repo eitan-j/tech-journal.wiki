@@ -21,4 +21,4 @@
 * keep the same filename to overwrite old versions
 * `--delete` to delete old files
 ### Cron
-* put in script in /etc/cron.hourly
+* put in script in /etc/cron.hourly (or daily etc.)
