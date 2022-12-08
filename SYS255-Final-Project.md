@@ -11,13 +11,13 @@
 * `mysqldump --user='wordpressuser' --password='password' wordpress > /var/www/html/database.sql`
   * please don't use 'password' as a password on a production server
 ### Sync it
-* `rsync -ae ssh --delete /var/www/html eitan@backup-eitan:"/home/eitan/backup/backup-$(date +"%a")"`
+* `rsync -aSe ssh --delete /var/www/html eitan@backup-eitan:"/home/eitan/backup/backup-$(date +"%a")"`
   * `-a` for archive
   * `-e ssh` to use ssh
   * `--delete` to delete old files
   * `$(date +"%a")` lets us keep one copy for each day of the week
 ### Sync the whole system
-* `rsync -aAXHe ssh --delete --exclude "/dev/*" --exclude "/proc/*" --exclude "/sys/*" --exclude "/tmp/*" --exclude "/run/*" --exclude "/mnt/*" --exclude "/media/* --exclude "lost+found" / eitan@backup-eitan:/home/eitan/backup/fullbackup`
+* `rsync -aAXHSe ssh --delete --exclude "/dev/*" --exclude "/proc/*" --exclude "/sys/*" --exclude "/tmp/*" --exclude "/run/*" --exclude "/mnt/*" --exclude "/media/* --exclude "lost+found" / eitan@backup-eitan:/home/eitan/backup/fullbackup`
   * keep the same filename to overwrite old versions
 ### Cron
 * put in script in /etc/cron.daily (or weekly etc.)
