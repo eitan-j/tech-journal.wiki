@@ -2,11 +2,10 @@
 * Create server blog01-eitan, to be backed up
 * Create server backup-eitan, to back up to
 ### Setup SSH
-* (on blog01-eitan)
+* as root@blog01-eitan
 * `ssh-keygen`
 * `ssh-copy-id eitan@backup-eitan`
 * use no passphrase so it can be done automatically
-* repeat with sudo also
 ### Dump database
 * `mysqldump --user='wordpressuser' --password='password' wordpress > /var/www/html/database.sql`
   * please don't use 'password' as a password on a production server
