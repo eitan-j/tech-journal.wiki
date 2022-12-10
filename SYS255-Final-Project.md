@@ -16,7 +16,8 @@
   * `-e ssh` to use ssh
   * `--delete` to delete old files
   * `$(date +"%a")` lets us keep one copy for each day of the week
-  * `-S` makes it work [link](https://stackoverflow.com/questions/19821186/rsync-sparse-does-transfer-whole-data)
+    * this is a somewhat hacky solution
+  * `-S` makes it work with sparce files
 ### Sync the whole system
 * `rsync -aAXHSe ssh --delete --exclude "/dev/*" --exclude "/proc/*" --exclude "/sys/*" --exclude "/tmp/*" --exclude "/run/*" --exclude "/mnt/*" --exclude "/media/* --exclude "lost+found" / eitan@backup-eitan:/home/eitan/backup/fullbackup`
   * keep the same filename to overwrite old versions
