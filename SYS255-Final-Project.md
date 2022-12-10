@@ -4,21 +4,22 @@
 ### Setup SSH
 * as `root@blog01-eitan`
 * `ssh-keygen`
-* `ssh-copy-id eitan@backup-eitan`
+* `ssh-copy-id root@backup-eitan`
 * use no passphrase so it can be done automatically
 ### Dump database
 * `mysqldump --user='wordpressuser' --password='password' wordpress > /var/www/html/database.sql`
   * please don't use 'password' as a password on a production server
 ### Sync /var/www/html
-* `rsync -aSe ssh --delete /var/www/html eitan@backup-eitan:"/home/eitan/backup/backup-$(date +"%a")"`
+* `rsync -aSe ssh --delete /var/www/html root@backup-eitan:"/home/eitan/backup/backup-$(date +"%a")"`
   * `-a` for archive
   * `-e ssh` to use ssh
   * `--delete` to delete old files
   * `$(date +"%a")` lets us keep one copy for each day of the week
     * this is a somewhat hacky solution
   * `-S` makes it work with sparce files
+  * root must be used to preserve all file ownership
 ### Sync the whole system
-* `rsync -aAXHSe ssh --delete --exclude "/dev/*" --exclude "/proc/*" --exclude "/sys/*" --exclude "/tmp/*" --exclude "/run/*" --exclude "/mnt/*" --exclude "/media/* --exclude "lost+found" / eitan@backup-eitan:/home/eitan/backup/fullbackup`
+* `rsync -aAXHSe ssh --delete --exclude "/dev/*" --exclude "/proc/*" --exclude "/sys/*" --exclude "/tmp/*" --exclude "/run/*" --exclude "/mnt/*" --exclude "/media/* --exclude "lost+found" / root@backup-eitan:/home/eitan/backup/fullbackup`
   * keep the same filename to overwrite old versions
   * `-AXH` are used to preserve additional metadata
 ### Cron
