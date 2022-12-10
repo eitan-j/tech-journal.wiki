@@ -2,7 +2,7 @@
 * Create server blog01-eitan, to be backed up
 * Create server backup-eitan, to back up to
 ### Setup SSH
-* as root@blog01-eitan
+* as `root@blog01-eitan`
 * `ssh-keygen`
 * `ssh-copy-id eitan@backup-eitan`
 * use no passphrase so it can be done automatically
