@@ -1,5 +1,5 @@
 ### Setup
-* Create server blog01-eitan, to be backed up
+* Create webserver blog01-eitan, to be backed up
 * Create server backup-eitan, to back up to
 ### Setup SSH
 * as `root@blog01-eitan`
@@ -9,7 +9,7 @@
 ### Dump database
 * `mysqldump --user='wordpressuser' --password='password' wordpress > /var/www/html/database.sql`
   * please don't use 'password' as a password on a production server
-### Sync it
+### Sync /var/www/html
 * `rsync -aSe ssh --delete /var/www/html eitan@backup-eitan:"/home/eitan/backup/backup-$(date +"%a")"`
   * `-a` for archive
   * `-e ssh` to use ssh
