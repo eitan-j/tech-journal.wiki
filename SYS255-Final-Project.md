@@ -20,5 +20,6 @@
 ### Sync the whole system
 * `rsync -aAXHSe ssh --delete --exclude "/dev/*" --exclude "/proc/*" --exclude "/sys/*" --exclude "/tmp/*" --exclude "/run/*" --exclude "/mnt/*" --exclude "/media/* --exclude "lost+found" / eitan@backup-eitan:/home/eitan/backup/fullbackup`
   * keep the same filename to overwrite old versions
+  * `-AXH` are used to preserve additional metadata
 ### Cron
 * put in script in /etc/cron.daily (or weekly etc.)
