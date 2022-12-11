@@ -27,7 +27,7 @@
 ### Cron
 * put in script in /etc/cron.daily (or weekly etc.)
 ### To revert from backup
-* disable selinux on backup server
-  * set `SELINUX = disabled` in /etc/selinux/config
-* switch to web server
- * `rsync -avAXHSe ssh --delete root@backup-eitan:/home/eitan/backup/fullbackup/ /`
+* `rsync -avAXHSe ssh --delete root@backup-eitan:/home/eitan/backup/backup-Sat/html/ /var/www/html/`
+* disable selinux, since we lost selinux attribute
+  * set `SELINUX=disabled` in /etc/selinux/config
+  * reboot
