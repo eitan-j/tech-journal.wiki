@@ -27,4 +27,4 @@
 ### Cron
 * put in script in /etc/cron.daily (or weekly etc.)
 ### To revert from backup
-* `rsync -avXHSe ssh --delete root@backup-eitan:/home/eitan/backup/fullbackup/ /`
+* `rsync -avAXHSe ssh --delete root@backup-eitan:/home/eitan/backup/fullbackup/ /`
