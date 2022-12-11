@@ -26,3 +26,5 @@
   * `--filter='-x security.selinux'` excludes the selinux attribute, which cant be copied
 ### Cron
 * put in script in /etc/cron.daily (or weekly etc.)
+### To revert from backup
+* `rsync -aXHSe ssh --delete root@backup-eitan:/home/eitan/backup/fullbackup/ /`
