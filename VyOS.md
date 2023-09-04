@@ -17,10 +17,10 @@ exit
 
 ### NAT
 ```
-set nat source rule 10 description "{description}"
-set nat source rule 10 outbound-interface {device}
-set nat source rule 10 source address {address}/{cidr}
-set nat source rule 10 translation address masquerade
+set nat source rule {number} description "{description}"
+set nat source rule {number} outbound-interface {device}
+set nat source rule {number} source address {address}/{cidr}
+set nat source rule {number} translation address masquerade
 ```
 
 ### DNS Forwarding
