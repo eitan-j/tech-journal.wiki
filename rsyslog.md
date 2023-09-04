@@ -17,7 +17,7 @@
 * Enable and start rsyslog
   * `systemctl enable --now rsyslog` (systemd)
 * Create and edit /etc/rsyslog.d/{configname}.conf
-  * `user.notice @{logerverip}`
+  * `{facility}.{priority} @{logerverip}`
 * Restart rsyslog
   * `systemctl restart rsyslog` (systemd)
 * Send test message
