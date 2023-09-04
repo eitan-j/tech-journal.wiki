@@ -1,5 +1,7 @@
 This is Eitan's tech journal.
 
+* [[SEC350]]
+
 * SEC260
   * [[SEC260 Labs]]
 
