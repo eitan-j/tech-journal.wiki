@@ -33,5 +33,5 @@ set service dns forwarding system
 ### Change username and password
 * `set system login user {name} authentication plaintext-password {password}`
 
-### Logging
+### Log to remote server
 * `set system syslog host {logserverip} facility authpriv level info`
