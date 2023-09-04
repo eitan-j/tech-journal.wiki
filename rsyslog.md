@@ -25,3 +25,10 @@
 #### Switch to log server
 * `tail /var/log/messages`
   * This should show `TESTMESSAGE` from log sender
+
+### How to make logs include timezones
+#### Switch to log sender
+* Edit /etc/rsyslog.conf
+  * Comment out line under "Use traditional/default timestamp format"
+* Restart rsyslog
+  * `systemctl restart rsyslog` (systemd)
