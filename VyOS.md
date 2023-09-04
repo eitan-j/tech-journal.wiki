@@ -29,3 +29,6 @@ set service dns forwarding listen-address {address}
 set service dns forwarding allow-from {addressblock}/{cidr}
 set service dns forwarding system
 ```
+
+### Change username and password
+* `set system login user {name} authentication plaintext-password {password}
