@@ -7,8 +7,11 @@ save
 exit
 ```
 
-### Network commands
+### Setup Commands
+* `set system login user {name} authentication plaintext-password {password}`
 * `set system host-name {hostname}` to set system hostname
+
+### Network commands
 * `delete interfaces ethernet {device} address {address}` to clear ethernet device
 * `set interfaces ethernet {device} description {description}` to give description to ethernet device
 * `set interfaces ethernet {device} address {address}/{cidr}` to give IP address and netmask to ethernet device
@@ -29,9 +32,6 @@ set service dns forwarding listen-address {address}
 set service dns forwarding allow-from {addressblock}/{cidr}
 set service dns forwarding system
 ```
-
-### Change username and password
-* `set system login user {name} authentication plaintext-password {password}`
 
 ### Log to remote server
 * `set system syslog host {logserverip} facility authpriv level info`
