@@ -33,5 +33,11 @@ set service dns forwarding allow-from {addressblock}/{cidr}
 set service dns forwarding system
 ```
 
+### Enable RIP Routing
+```
+set protocols rip interface {interface}
+set protocols rip network {addressblock}/{cidr}
+```
+
 ### Log to remote server
 * `set system syslog host {logserverip} facility authpriv level info`
