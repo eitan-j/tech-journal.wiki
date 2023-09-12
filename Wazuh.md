@@ -4,3 +4,4 @@
 * `sudo bash ./wazuh-install.sh -a -i`
   * `-a` to install Wazuh server, indexer, and dashboard
   * `-i` to ignore system requirements
+  * **Write down the password**
