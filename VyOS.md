@@ -55,7 +55,7 @@ set firewall name {firewallname} rule {rulenumber} action accept
 set firewall name {firewallname} rule {rulenumber} description {description}
 set firewall name {firewallname} rule {rulenumber} destination address {ipaddress}
 set firewall name {firewallname} rule {rulenumber} destination port {port}
-set firewall name {firewallname} rule {rulenumber} protocol tcp
+set firewall name {firewallname} rule {rulenumber} protocol {protocol}
 ```
 
 ### Allow established connections
