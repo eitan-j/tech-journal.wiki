@@ -51,10 +51,10 @@ set zone-policy zone {zoneto} from {zonefrom} firewall name {firewallname}
 
 ### Create firewall rule
 ```
-set firewall name {firewallname} rule {rulenumber} action accept
+set firewall name {firewallname} rule {rulenumber} action accept/reject/drop
 set firewall name {firewallname} rule {rulenumber} description {description}
-set firewall name {firewallname} rule {rulenumber} destination address {ipaddress}
-set firewall name {firewallname} rule {rulenumber} destination port {port}
+set firewall name {firewallname} rule {rulenumber} source/destination address {ipaddress}
+set firewall name {firewallname} rule {rulenumber} source/destination port {port}
 set firewall name {firewallname} rule {rulenumber} protocol {protocol}
 ```
 
