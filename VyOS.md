@@ -60,3 +60,6 @@ set firewall name {firewallname} rule {rulenumber} protocol tcp
 
 ### Allow established connections
 ```
+set firewall name {firewallname} rule 1 action accept
+set firewall name {firewallname} rule 1 state established enable
+```
