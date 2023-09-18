@@ -57,3 +57,6 @@ set firewall name {firewallname} rule {rulenumber} destination address {ipaddres
 set firewall name {firewallname} rule {rulenumber} destination port {port}
 set firewall name {firewallname} rule {rulenumber} protocol tcp
 ```
+
+### Allow established connections
+```
