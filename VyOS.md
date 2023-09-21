@@ -64,3 +64,6 @@ set firewall name {firewallname} rule {rulenumber} protocol {protocol}
 set firewall name {firewallname} rule 1 action accept
 set firewall name {firewallname} rule 1 state established enable
 ```
+
+### Export commands
+* `show configuration commands | grep -v "syslog global\|ntp\|login\|console\|config\|hw-id\|loopback\|conntrack"`
