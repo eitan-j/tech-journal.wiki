@@ -46,6 +46,7 @@ set protocols rip network {addressblock}/{cidr}
 ```
 set firewall name {firewallname} default-action drop
 set firewall name {firewallname} enable-default-log
+set zone-policy zone {zone} interface {interface}
 set zone-policy zone {zoneto} from {zonefrom} firewall name {firewallname}
 ```
 
