@@ -15,3 +15,5 @@ network:
         - to: default
           via: {gatewayaddress}
 ```
+
+* `netplan apply`
