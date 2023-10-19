@@ -14,6 +14,8 @@ network:
       routes:
         - to: default
           via: {gatewayaddress}
+        - to: {otherroute}/{cidr}
+          via: {othergateway}
 ```
 
 * `netplan apply`
