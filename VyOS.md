@@ -76,3 +76,4 @@ set nat destination rule {number} inbound-interface {interface}
 set nat destination rule {number} protocol {protocol}
 set nat destination rule {number} translation address {forwarding address}
 set nat destination rule {number} translation port {forwarding port}
+```
