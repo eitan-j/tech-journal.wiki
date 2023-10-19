@@ -67,3 +67,12 @@ set firewall name {firewallname} rule 1 state established enable
 
 ### Export commands
 * `show configuration commands | grep -v "syslog global\|ntp\|login\|console\|config\|hw-id\|loopback\|conntrack"`
+
+### Port forwarding
+```
+set nat destination rule {number} description {description}
+set nat destination rule {number} destination port {inbound port}
+set nat destination rule {number} inbound-interface {interface}
+set nat destination rule {number} protocol {protocol}
+set nat destination rule {number} translation address {forwarding address}
+set nat destination rule {number} translation port {forwarding port}
