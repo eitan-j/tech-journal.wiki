@@ -7,8 +7,7 @@ network:
   ethernets:
     {devicename}:
       dhcp4: no
-      addresses:
-        - {address}/{cidr}
+      addresses: [{address}/{cidr}]
       nameservers:
         addresses: [{dnsaddress}]
       routes:
