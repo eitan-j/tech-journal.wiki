@@ -14,6 +14,5 @@
   * save and exit
 * stop any containers already using port 80 with `docker compose down` in other dir
 * return to discourse dir
-* `docker compose up -d`
-  * `-d` runs it in the background
-* doesn't work
+* `docker compose up`
+* wait a while and see what happens (precompiling starts 19:42:03.52)
