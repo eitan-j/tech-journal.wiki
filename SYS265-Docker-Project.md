@@ -16,3 +16,4 @@
 * return to discourse dir
 * `docker compose up -d`
   * `-d` runs it in the background
+* doesn't work
