@@ -14,5 +14,5 @@
   * save and exit
 * stop any containers already using port 80 with `docker compose down` in other dir
 * return to discourse dir
-* `docker compose up` -d
+* `docker compose up -d`
 * takes about 10 minutes on the VM
