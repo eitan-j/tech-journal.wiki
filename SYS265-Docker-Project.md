@@ -12,3 +12,4 @@
 * return to discourse dir
 * `docker compose up -d`
 * takes about 10 minutes on the VM
+* I can't create accounts without a working SMTP server, so I can't really do anything other than look at the default posts
