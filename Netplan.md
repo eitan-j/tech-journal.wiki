@@ -10,6 +10,7 @@ network:
       addresses: [{address}/{cidr}]
       nameservers:
         addresses: [{dnsaddress}]
+        search: [eitan.local]
       routes:
         - to: default
           via: {gatewayaddress}
