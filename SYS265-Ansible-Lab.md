@@ -3,3 +3,4 @@
   * Mofify `roles/oufy.webmin/tasks/webmin.yaml` line 22 to:
     * `when: ansible_os_family == "RedHat" or ansible_os_family == "Rocky"`
   * `systemctl start webmin`
+* Windows won't install OpenSSH server
